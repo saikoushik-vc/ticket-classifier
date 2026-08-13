@@ -44,3 +44,18 @@ model.fit(X_train_vec, y_train)
 preds = model.predict(X_test_vec)
 print("accuracy:", accuracy_score(y_test, preds))
 print(classification_report(y_test, preds))
+
+new_tickets = [
+    "I was charged twice for my subscription this month",
+    "The app keeps crashing every time I log in",
+    "How many sick leave days do I have left",
+    "Do you offer discounts for students",
+    "Not sure who to contact but something seems wrong with my account",
+]
+
+new_clean = [clean_text(t) for t in new_tickets]
+new_vec = vectorizer.transform(new_clean)
+preds = model.predict(new_vec)
+
+for ticket, pred in zip(new_tickets, preds):
+    print(f"{pred:12} | {ticket}")

@@ -33,3 +33,14 @@ X_test_vec = vectorizer.transform(X_test)
 
 print(X_train_vec.shape)
 print(X_test_vec.shape)
+
+
+from sklearn.naive_bayes import MultinomialNB
+from sklearn.metrics import accuracy_score, classification_report
+
+model = MultinomialNB()
+model.fit(X_train_vec, y_train)
+
+preds = model.predict(X_test_vec)
+print("accuracy:", accuracy_score(y_test, preds))
+print(classification_report(y_test, preds))

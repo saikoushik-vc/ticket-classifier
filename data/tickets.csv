@@ -1,0 +1,220 @@
+ticket_id,subject,body,category
+1178,Do you have a referral program,"Please remove me from your marketing email list, I'd still like to keep my account but stop receiving newsletters. Thanks, Tom",General
+1066,Dashboard showing blank white screen,"The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Sara",Technical
+1190,Where can I find your documentation,"Before I sign up, I wanted to ask a couple of quick questions about how the dashboard handles data across regions. Thanks, Meera",General
+1211,Question about referral bonus payout,"When does the employee referral bonus actually get paid out, is it with the next payroll cycle.",HR
+1130,Promotion discussion follow up,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Carlos",HR
+1201,Payment page is broken,"The payment page just spins forever after I click pay, never actually completes the transaction.",Technical
+1098,the admin console keeps crashing on startup,"Every time I open the billing portal on my laptop it crashes within a few seconds of loading. I've tried reinstalling twice, same result. Running Windows 11. Thanks, Ravi",Technical
+1044,Subscription charged twice this month,"I upgraded from the basic to the pro plan mid-cycle and I'm not sure if I was billed correctly for the remaining days. Could someone walk me through the proration? Thanks, Lucia",Billing
+1029,Need a copy of invoice #19862,"The tax line on invoice #58393 shows an amount that doesn't match our usual rate. Can someone confirm this is correct or issue a corrected invoice? Thanks, Alex",Billing
+1067,Two-factor code never arrives,"I've been trying to log in for the last hour and keep getting a 500 internal server error. My teammates say they can log in fine. Thanks, Jake",Technical
+1196,Event sponsorship inquiry,"Could you point me to your developer documentation? I couldn't find a direct link on the website. Thanks, Lucia",General
+1142,Payroll discrepancy this month,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Fatima",HR
+1105,Need updated offer letter,"My payslip for Jan 16 shows a lower amount than expected, it looks like a deduction was applied that I don't recognize. Could someone review this? Thanks, Fatima",HR
+1151,Feedback on recent update,"Could you send over a media kit or brand assets, we're featuring your company in a roundup piece. Thanks, Fatima",General
+1077,Password reset link not working,"I'm calling the reports endpoint with the same API key I always use and now getting a 403 forbidden even though nothing changed on our side. Thanks, Alex",Technical
+1167,Unsubscribe from marketing emails,"I'm writing an article about tools in this space and would love a quick quote or some background info from your team, happy to work around your schedule. Thanks, Daniel",General
+1204,Subscription still active after cancelling,"I cancelled weeks ago through the app but I'm still being billed every month, can someone actually cancel this on your end.",Billing
+1166,Media kit request,"No issue to report, just wanted to say the support team has been great and the mobile app has made our workflow a lot easier. Thanks, Meera",General
+1071,"Can't log in, getting error 500","The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Alex",Technical
+1145,Promotion discussion follow up,"My background verification has been pending for over two weeks now and it's blocking my final onboarding steps, can you check on the status? Thanks, Carlos",HR
+1002,Where is my receipt for #65392,"Hi, I was charged $56.48 on Feb 12 but my plan is only supposed to cost less than that. Can someone check my account and explain the difference? Thanks, Jake",Billing
+1113,Background verification pending,"I have a question about the parental leave policy, specifically how much notice I need to give before the leave starts. Thanks, Alex",HR
+1184,Requesting a product demo,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Daniel",General
+1194,Question before signing up,"Could someone set up a product demo for our team? We're evaluating a few tools and want to see the desktop client in action. Thanks, Daniel",General
+1103,Performance review scheduling,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Daniel",HR
+1017,Refund not received yet,"I cancelled my subscription last month but I still see a charge of $343.82 on Feb 2. I'd like a refund processed as soon as possible. Thanks, Carlos",Billing
+1082,Search feature returns no results at all,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Wei",Technical
+1080,Mobile app crashes when opening reports,"The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Carlos",Technical
+1024,Question about proration on upgrade,"There are two identical charges of $243.79 on my statement, both dated Oct 4, order #11220. This looks like a duplicate transaction, please refund one of them. Thanks, Wei",Billing
+1069,Dashboard showing blank white screen,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Carlos",Technical
+1146,PF withdrawal process query,"I started three weeks ago and still haven't received my employee ID card, is there something I need to do to get it issued? Thanks, Carlos",HR
+1027,Tax amount looks incorrect,"My card was declined when the system tried to auto-renew on Jan 3, even though there's enough balance on it. Can you look into why the transaction failed? Thanks, Ravi",Billing
+1028,Payment method update failing,"Could you send me a PDF copy of the invoice for order #31178? I need it for our accounting records. Thanks, Lucia",Billing
+1177,Feedback on recent update,"We're organizing an industry meetup next quarter and wondered if your company would be interested in sponsoring or having a booth. Thanks, Meera",General
+1104,Onboarding checklist for new hire,"Hi HR team, could you confirm how many paid leave days I have left for this year? My portal shows a number that doesn't match my own tracking. Thanks, Daniel",HR
+1120,PF withdrawal process query,"Could you send over the onboarding checklist for our new hire starting Jun 6? I want to make sure IT and payroll are looped in on time. Thanks, Nina",HR
+1143,Requesting work from home approval,"I recently accepted a new role internally and need an updated offer letter reflecting the new title and compensation. Thanks, Wei",HR
+1012,Billing cycle date is wrong,"My statement shows my subscription was charged twice this month, once on the 1st and once on Apr 19. Only one charge should have gone through. Thanks, Daniel",Billing
+1093,Password reset link not working,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Fatima",Technical
+1019,Where is my receipt for #82132,"I had store credit on my account that should have covered part of invoice #22224, but it looks like the full amount was charged instead. Thanks, Priya",Billing
+1134,Need updated offer letter,"I'm writing to formally submit my resignation, my last working day will be Jun 22. Please let me know the next steps for offboarding. Thanks, Daniel",HR
+1026,Duplicate charge on my account,"I want to downgrade from the enterprise plan to the standard one and get a partial refund for the unused days this month. Thanks, Jake",Billing
+1170,Feedback on recent update,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Ravi",General
+1025,Refund not received yet,"The tax line on invoice #47353 shows an amount that doesn't match our usual rate. Can someone confirm this is correct or issue a corrected invoice? Thanks, Sara",Billing
+1191,Event sponsorship inquiry,"Do you currently have a referral program for existing customers? I'd like to recommend a few colleagues. Thanks, Tom",General
+1155,Interested in a partnership,"Could you point me to your developer documentation? I couldn't find a direct link on the website. Thanks, Jake",General
+1064,"Page won't load, stuck on spinner","The page is stuck on a loading spinner and never finishes loading, I've tried clearing cache and a different browser with the same result. Thanks, Fatima",Technical
+1031,Need a copy of invoice #41029,"I want to downgrade from the enterprise plan to the standard one and get a partial refund for the unused days this month. Thanks, Meera",Billing
+1158,Requesting a product demo,"Before I sign up, I wanted to ask a couple of quick questions about how the API handles data across regions. Thanks, Emma",General
+1057,App is down for our whole team,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Fatima",Technical
+1162,Feedback on recent update,"Do you currently have a referral program for existing customers? I'd like to recommend a few colleagues. Thanks, Ravi",General
+1042,Late fee applied by mistake,"Hi, I was charged $294.31 on Feb 15 but my plan is only supposed to cost less than that. Can someone check my account and explain the difference? Thanks, Jake",Billing
+1189,Do you have a referral program,"We run a small startup and would love to explore a potential partnership or integration with your product, who's the best person to talk to? Thanks, Daniel",General
+1123,Need help with benefits enrollment,"I'd like to request approval to work from home for the next two weeks starting Nov 16 due to a family situation. Thanks, Priya",HR
+1153,Do you have a referral program,"No issue to report, just wanted to say the support team has been great and the admin console has made our workflow a lot easier. Thanks, Emma",General
+1076,Password reset link not working,"I'm calling the reports endpoint with the same API key I always use and now getting a 403 forbidden even though nothing changed on our side. Thanks, Daniel",Technical
+1160,Feature suggestion for the roadmap,"Could someone set up a product demo for our team? We're evaluating a few tools and want to see the mobile app in action. Thanks, Carlos",General
+1088,Integration with Slack stopped working,"The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Carlos",Technical
+1108,Background verification pending,"My background verification has been pending for over two weeks now and it's blocking my final onboarding steps, can you check on the status? Thanks, Jake",HR
+1168,Just wanted to say thanks,"I'm writing an article about tools in this space and would love a quick quote or some background info from your team, happy to work around your schedule. Thanks, Jake",General
+1107,Need updated offer letter,"My background verification has been pending for over two weeks now and it's blocking my final onboarding steps, can you check on the status? Thanks, Nina",HR
+1183,Press inquiry for an article,"Hi, I'm just exploring the web portal and had a general question about what it's best suited for before I commit to anything. Not urgent at all. Thanks, Carlos",General
+1171,Requesting a product demo,"Please remove me from your marketing email list, I'd still like to keep my account but stop receiving newsletters. Thanks, Jake",General
+1208,Payslip access issue,"I can't access last month's payslip on the HR portal, it just shows a loading icon indefinitely.",Technical
+1198,Inquiry about enterprise pricing tiers,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Wei",General
+1068,the admin console keeps crashing on startup,"Our Slack integration used to post updates automatically and it just stopped working sometime after Apr 9, no error message anywhere. Thanks, Fatima",Technical
+1136,Missing reimbursement in payslip,"I started three weeks ago and still haven't received my employee ID card, is there something I need to do to get it issued? Thanks, Ravi",HR
+1016,Tax amount looks incorrect,"I upgraded from the basic to the pro plan mid-cycle and I'm not sure if I was billed correctly for the remaining days. Could someone walk me through the proration? Thanks, Ravi",Billing
+1161,Just wanted to say thanks,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Meera",General
+1006,Card declined during renewal,"The tax line on invoice #99733 shows an amount that doesn't match our usual rate. Can someone confirm this is correct or issue a corrected invoice? Thanks, Meera",Billing
+1005,Duplicate charge on my account,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Carlos",Billing
+1202,Error when viewing my invoice,I get a blank screen with a console error whenever I try to open my latest invoice online.,Technical
+1070,Sync between devices is broken,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Ravi",Technical
+1125,Missing reimbursement in payslip,"I submitted a travel reimbursement request last month for $245.57 and it's not showing up on my latest payslip, could you check the status? Thanks, Carlos",HR
+1163,Just wanted to say thanks,"I couldn't find a direct line to your sales team on the website, could someone point me in the right direction? Thanks, Nina",General
+1001,Question about proration on upgrade,"I upgraded from the basic to the pro plan mid-cycle and I'm not sure if I was billed correctly for the remaining days. Could someone walk me through the proration? Thanks, Tom",Billing
+1099,API returning 403 for valid requests,"Our Slack integration used to post updates automatically and it just stopped working sometime after Jun 7, no error message anywhere. Thanks, Nina",Technical
+1129,Employee ID card not issued yet,"Could you send over the onboarding checklist for our new hire starting May 9? I want to make sure IT and payroll are looped in on time. Thanks, Carlos",HR
+1192,Unsubscribe from marketing emails,"Could you send over a media kit or brand assets, we're featuring your company in a roundup piece. Thanks, Nina",General
+1007,Where is my receipt for #62581,"Hi, I was charged $344.63 on Jul 21 but my plan is only supposed to cost less than that. Can someone check my account and explain the difference? Thanks, Jake",Billing
+1126,Onboarding checklist for new hire,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Ravi",HR
+1000,Payment method update failing,"I cancelled my subscription last month but I still see a charge of $225.04 on Jan 3. I'd like a refund processed as soon as possible. Thanks, Alex",Billing
+1018,Need a copy of invoice #42591,"I was charged a late fee of $102.35 even though I paid on time on Aug 8. Please reverse this charge. Thanks, Emma",Billing
+1058,Search feature returns no results at all,"The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Meera",Technical
+1004,Credit not applied to invoice,"I never received a receipt for order #20458, could you resend it to my email on file? Thanks, Emma",Billing
+1036,Tax amount looks incorrect,"I had store credit on my account that should have covered part of invoice #96951, but it looks like the full amount was charged instead. Thanks, Jake",Billing
+1061,Two-factor code never arrives,"the desktop client is completely down for our entire team right now, nobody can access it, this is blocking our whole workday. Thanks, Emma",Technical
+1214,Can't tell if this is a bug or expected,"Not sure if this is intentional or a bug, but my usage numbers reset randomly and I lose my history.",Technical
+1210,New hire laptop request,Could someone in HR coordinate with IT to get a laptop ready for our new hire starting next week.,HR
+1048,Overcharged on my last invoice,"Could you send me a PDF copy of the invoice for order #61645? I need it for our accounting records. Thanks, Emma",Billing
+1138,Resignation letter submission,"My payslip for Jul 3 shows a lower amount than expected, it looks like a deduction was applied that I don't recognize. Could someone review this? Thanks, Sara",HR
+1109,Resignation letter submission,"Could you send over the onboarding checklist for our new hire starting Feb 14? I want to make sure IT and payroll are looped in on time. Thanks, Carlos",HR
+1119,Need help with benefits enrollment,"I'm writing to formally submit my resignation, my last working day will be Aug 3. Please let me know the next steps for offboarding. Thanks, Tom",HR
+1117,Onboarding checklist for new hire,"I'm writing to formally submit my resignation, my last working day will be Oct 2. Please let me know the next steps for offboarding. Thanks, Priya",HR
+1051,Export to CSV is failing silently,"Every time I open the desktop client on my laptop it crashes within a few seconds of loading. I've tried reinstalling twice, same result. Running Windows 11. Thanks, Jake",Technical
+1154,Feedback on recent update,"Could someone set up a product demo for our team? We're evaluating a few tools and want to see the dashboard in action. Thanks, Emma",General
+1015,Refund not received yet,"My billing cycle used to renew on the 1st but it now shows Jun 3 instead. I didn't change any settings, so I'm confused about why the date moved. Thanks, Alex",Billing
+1128,Question about parental leave policy,"My background verification has been pending for over two weeks now and it's blocking my final onboarding steps, can you check on the status? Thanks, Daniel",HR
+1159,Event sponsorship inquiry,"I have a small feature suggestion, it would be great if the admin console supported dark mode across all views, not just the dashboard. Thanks, Wei",General
+1175,Media kit request,"Do you currently have a referral program for existing customers? I'd like to recommend a few colleagues. Thanks, Alex",General
+1100,Missing reimbursement in payslip,"I submitted a travel reimbursement request last month for $212.35 and it's not showing up on my latest payslip, could you check the status? Thanks, Sara",HR
+1217,Manager access request,"Could someone grant my manager admin access on the account, not sure if that's a support or HR request.",General
+1213,Feature works but billing is confusing,"The product itself works fine but I genuinely can't tell what I'm being charged for each month, the invoice breakdown is unclear.",Billing
+1079,Search feature returns no results at all,"Changes I make on desktop aren't showing up on mobile and vice versa. The sync indicator says 'up to date' but the data is clearly different. Thanks, Lucia",Technical
+1203,Charged for a feature that's broken,"I'm paying for the pro tier specifically for the export feature and it hasn't worked in two weeks, I want a partial refund.",Billing
+1165,Unsubscribe from marketing emails,"We run a small startup and would love to explore a potential partnership or integration with your product, who's the best person to talk to? Thanks, Meera",General
+1215,Interested in switching plans,"We're thinking about moving from monthly to annual billing, what would that change about our current rate.",Billing
+1011,Card declined during renewal,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Alex",Billing
+1102,Employee ID card not issued yet,"I recently accepted a new role internally and need an updated offer letter reflecting the new title and compensation. Thanks, Sara",HR
+1149,Complaint about a coworker's conduct,"I'm writing to formally submit my resignation, my last working day will be Feb 14. Please let me know the next steps for offboarding. Thanks, Emma",HR
+1090,Two-factor code never arrives,"I requested a password reset and clicked the link in the email but it just says the link has expired, even though I clicked it within a minute. Thanks, Fatima",Technical
+1050,Search feature returns no results at all,"Our Slack integration used to post updates automatically and it just stopped working sometime after Feb 25, no error message anywhere. Thanks, Ravi",Technical
+1207,Salary revision timeline,Following up on when salary revisions typically get processed after a promotion is approved.,HR
+1052,App is down for our whole team,"The page is stuck on a loading spinner and never finishes loading, I've tried clearing cache and a different browser with the same result. Thanks, Meera",Technical
+1173,Inquiry about enterprise pricing tiers,"Could someone set up a product demo for our team? We're evaluating a few tools and want to see the API in action. Thanks, Daniel",General
+1037,Tax amount looks incorrect,"There are two identical charges of $224.85 on my statement, both dated Jul 22, order #35144. This looks like a duplicate transaction, please refund one of them. Thanks, Carlos",Billing
+1197,General question about your product,"Could you point me to your developer documentation? I couldn't find a direct link on the website. Thanks, Wei",General
+1041,Downgrade plan and get refund,"I never received a receipt for order #74799, could you resend it to my email on file? Thanks, Jake",Billing
+1118,Question about my leave balance,"I'd like to request approval to work from home for the next two weeks starting Jul 6 due to a family situation. Thanks, Ravi",HR
+1131,Need help with benefits enrollment,"I recently accepted a new role internally and need an updated offer letter reflecting the new title and compensation. Thanks, Meera",HR
+1060,Mobile app crashes when opening reports,"I fill out the intake form, hit submit, and it looks successful, but when I refresh the page none of my entries are there. Thanks, Fatima",Technical
+1003,Where is my receipt for #15695,"My billing cycle used to renew on the 1st but it now shows Nov 20 instead. I didn't change any settings, so I'm confused about why the date moved. Thanks, Nina",Billing
+1034,Payment method update failing,"The tax line on invoice #15014 shows an amount that doesn't match our usual rate. Can someone confirm this is correct or issue a corrected invoice? Thanks, Wei",Billing
+1195,Feature suggestion for the roadmap,"Hi, I'm just exploring the admin console and had a general question about what it's best suited for before I commit to anything. Not urgent at all. Thanks, Fatima",General
+1182,Media kit request,"Please remove me from your marketing email list, I'd still like to keep my account but stop receiving newsletters. Thanks, Sara",General
+1115,Onboarding checklist for new hire,"I'm trying to enroll in the health benefits plan before the deadline but the portal keeps throwing an error when I submit my selections. Thanks, Emma",HR
+1013,Refund not received yet,"I cancelled my subscription last month but I still see a charge of $93.33 on Sep 28. I'd like a refund processed as soon as possible. Thanks, Meera",Billing
+1094,Sync between devices is broken,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Tom",Technical
+1059,"Page won't load, stuck on spinner","When I try to export my data to CSV, the button spins for a bit and then nothing happens, no file downloads and no error shows up. Thanks, Meera",Technical
+1187,Requesting a product demo,"Please remove me from your marketing email list, I'd still like to keep my account but stop receiving newsletters. Thanks, Daniel",General
+1075,Uploads stuck at 0% forever,"I'm calling the reports endpoint with the same API key I always use and now getting a 403 forbidden even though nothing changed on our side. Thanks, Fatima",Technical
+1216,Team offsite sponsorship ask,"We're a customer running an internal hackathon and wondered if you'd sponsor some swag, not an HR or billing thing, just a fun ask.",General
+1144,Question about my leave balance,"I'm writing to formally submit my resignation, my last working day will be Jun 8. Please let me know the next steps for offboarding. Thanks, Lucia",HR
+1157,How do I contact your sales team,"Wanted to share some quick feedback after using the latest update, overall it feels smoother but I have a couple of small suggestions. Thanks, Meera",General
+1087,Data isn't saving after I submit the form,"Our Slack integration used to post updates automatically and it just stopped working sometime after Oct 28, no error message anywhere. Thanks, Daniel",Technical
+1112,Payroll discrepancy this month,"Could you send over the onboarding checklist for our new hire starting Oct 22? I want to make sure IT and payroll are looped in on time. Thanks, Lucia",HR
+1179,Do you have a referral program,"I have a small feature suggestion, it would be great if the API supported dark mode across all views, not just the dashboard. Thanks, Meera",General
+1193,Feature suggestion for the roadmap,"We run a small startup and would love to explore a potential partnership or integration with your product, who's the best person to talk to? Thanks, Tom",General
+1043,Card declined during renewal,"My statement shows my subscription was charged twice this month, once on the 1st and once on Aug 9. Only one charge should have gone through. Thanks, Fatima",Billing
+1089,the admin console keeps crashing on startup,"The search bar returns zero results for terms I know exist in my data, this started happening today out of nowhere. Thanks, Jake",Technical
+1200,Card update keeps failing,Every time I try to update my card on the billing portal it throws a generic error and won't save the new details.,Technical
+1030,Card declined during renewal,"Hi, I was charged $61.45 on Sep 28 but my plan is only supposed to cost less than that. Can someone check my account and explain the difference? Thanks, Ravi",Billing
+1185,Inquiry about enterprise pricing tiers,"I have a small feature suggestion, it would be great if the billing portal supported dark mode across all views, not just the dashboard. Thanks, Priya",General
+1014,Downgrade plan and get refund,"Could you send me a PDF copy of the invoice for order #77839? I need it for our accounting records. Thanks, Sara",Billing
+1038,Late fee applied by mistake,"I had store credit on my account that should have covered part of invoice #66346, but it looks like the full amount was charged instead. Thanks, Daniel",Billing
+1033,Duplicate charge on my account,"I never received a receipt for order #46517, could you resend it to my email on file? Thanks, Jake",Billing
+1053,Search feature returns no results at all,"I requested a password reset and clicked the link in the email but it just says the link has expired, even though I clicked it within a minute. Thanks, Nina",Technical
+1132,Complaint about a coworker's conduct,"I have a question about the parental leave policy, specifically how much notice I need to give before the leave starts. Thanks, Priya",HR
+1065,Export to CSV is failing silently,"Every time I open the mobile app on my laptop it crashes within a few seconds of loading. I've tried reinstalling twice, same result. Running Windows 11. Thanks, Daniel",Technical
+1081,Search feature returns no results at all,"I fill out the intake form, hit submit, and it looks successful, but when I refresh the page none of my entries are there. Thanks, Lucia",Technical
+1199,Feedback on recent update,"Could you send over a media kit or brand assets, we're featuring your company in a roundup piece. Thanks, Sara",General
+1101,PF withdrawal process query,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Fatima",HR
+1083,"Can't log in, getting error 500","My file upload has been stuck at 0% for over ten minutes now, tried a smaller file and it still won't move past 0%. Thanks, Lucia",Technical
+1095,"Can't log in, getting error 500","Changes I make on desktop aren't showing up on mobile and vice versa. The sync indicator says 'up to date' but the data is clearly different. Thanks, Jake",Technical
+1205,Question about team pricing,"Curious how billing works if we add more seats mid-cycle, would love a quick breakdown before we commit.",General
+1008,Cancel auto-renewal,"My card was declined when the system tried to auto-renew on Apr 5, even though there's enough balance on it. Can you look into why the transaction failed? Thanks, Ravi",Billing
+1039,Billing cycle date is wrong,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Fatima",Billing
+1122,Onboarding checklist for new hire,"I'd like to request approval to work from home for the next two weeks starting Nov 27 due to a family situation. Thanks, Emma",HR
+1092,Dashboard showing blank white screen,"your platform is completely down for our entire team right now, nobody can access it, this is blocking our whole workday. Thanks, Nina",Technical
+1141,Need updated offer letter,"I have a question about the parental leave policy, specifically how much notice I need to give before the leave starts. Thanks, Wei",HR
+1078,Two-factor code never arrives,"I requested a password reset and clicked the link in the email but it just says the link has expired, even though I clicked it within a minute. Thanks, Wei",Technical
+1021,Late fee applied by mistake,"I was charged a late fee of $38.06 even though I paid on time on Oct 16. Please reverse this charge. Thanks, Jake",Billing
+1022,Tax amount looks incorrect,"I had store credit on my account that should have covered part of invoice #98501, but it looks like the full amount was charged instead. Thanks, Lucia",Billing
+1218,Delayed final settlement,It's been three weeks since my last working day and I still haven't received my final settlement amount.,HR
+1150,Question before signing up,"I couldn't find a direct line to your sales team on the website, could someone point me in the right direction? Thanks, Daniel",General
+1032,Payment method update failing,"I never received a receipt for order #71694, could you resend it to my email on file? Thanks, Meera",Billing
+1209,Reimbursement portal not loading,"The expense reimbursement portal has been down for me since yesterday, just a blank page.",Technical
+1085,Export to CSV is failing silently,"I never receive the two-factor authentication code by SMS, I've tried resending it five times over the last 20 minutes. Thanks, Jake",Technical
+1111,Background verification pending,"I started three weeks ago and still haven't received my employee ID card, is there something I need to do to get it issued? Thanks, Wei",HR
+1172,Feature suggestion for the roadmap,"Wanted to share some quick feedback after using the latest update, overall it feels smoother but I have a couple of small suggestions. Thanks, Sara",General
+1072,Dashboard showing blank white screen,"When I try to export my data to CSV, the button spins for a bit and then nothing happens, no file downloads and no error shows up. Thanks, Lucia",Technical
+1135,Promotion discussion follow up,"I'd like to request approval to work from home for the next two weeks starting Oct 15 due to a family situation. Thanks, Fatima",HR
+1147,Requesting work from home approval,"I want to raise a concern about a coworker's behavior in our last team meeting, I'd like to discuss this privately with someone from HR. Thanks, Alex",HR
+1114,Need help with benefits enrollment,"I recently accepted a new role internally and need an updated offer letter reflecting the new title and compensation. Thanks, Carlos",HR
+1110,Payroll discrepancy this month,"Following up on the promotion discussion from last quarter, I wanted to check what the next steps are and when a decision might be made. Thanks, Meera",HR
+1180,Press inquiry for an article,"Could you send over a media kit or brand assets, we're featuring your company in a roundup piece. Thanks, Meera",General
+1023,Credit not applied to invoice,"I want to downgrade from the enterprise plan to the standard one and get a partial refund for the unused days this month. Thanks, Sara",Billing
+1097,App is down for our whole team,"The page is stuck on a loading spinner and never finishes loading, I've tried clearing cache and a different browser with the same result. Thanks, Alex",Technical
+1010,Cancel auto-renewal,"The tax line on invoice #94012 shows an amount that doesn't match our usual rate. Can someone confirm this is correct or issue a corrected invoice? Thanks, Ravi",Billing
+1140,PF withdrawal process query,"I'm trying to enroll in the health benefits plan before the deadline but the portal keeps throwing an error when I submit my selections. Thanks, Jake",HR
+1164,Question before signing up,"Do you currently have a referral program for existing customers? I'd like to recommend a few colleagues. Thanks, Alex",General
+1137,Missing reimbursement in payslip,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Emma",HR
+1009,Tax amount looks incorrect,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Priya",Billing
+1063,Sync between devices is broken,"I requested a password reset and clicked the link in the email but it just says the link has expired, even though I clicked it within a minute. Thanks, Alex",Technical
+1139,Onboarding checklist for new hire,"I'd like to request approval to work from home for the next two weeks starting Aug 23 due to a family situation. Thanks, Alex",HR
+1040,Payment method update failing,"I want to downgrade from the enterprise plan to the standard one and get a partial refund for the unused days this month. Thanks, Emma",Billing
+1169,Press inquiry for an article,"I'm writing an article about tools in this space and would love a quick quote or some background info from your team, happy to work around your schedule. Thanks, Nina",General
+1219,Random logouts all day,"I keep getting logged out of the platform randomly every 10-15 minutes, having to sign back in constantly.",Technical
+1148,Onboarding checklist for new hire,"I'd like to understand the process for a partial PF withdrawal, what documents do I need to submit and how long does it usually take? Thanks, Jake",HR
+1020,Need a copy of invoice #62565,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Fatima",Billing
+1084,"Page won't load, stuck on spinner","The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Ravi",Technical
+1188,Media kit request,"No issue to report, just wanted to say the support team has been great and the billing portal has made our workflow a lot easier. Thanks, Jake",General
+1124,Missing reimbursement in payslip,"I started three weeks ago and still haven't received my employee ID card, is there something I need to do to get it issued? Thanks, Nina",HR
+1176,Do you have a referral program,"Could you send over a media kit or brand assets, we're featuring your company in a roundup piece. Thanks, Nina",General
+1054,Export to CSV is failing silently,"The mobile app crashes every single time I try to open the reports tab, works fine everywhere else in the app. Thanks, Jake",Technical
+1127,Missing reimbursement in payslip,"I want to raise a concern about a coworker's behavior in our last team meeting, I'd like to discuss this privately with someone from HR. Thanks, Jake",HR
+1055,Data isn't saving after I submit the form,"Every time I open the admin console on my laptop it crashes within a few seconds of loading. I've tried reinstalling twice, same result. Running Windows 11. Thanks, Lucia",Technical
+1062,Mobile app crashes when opening reports,"The dashboard just shows a blank white screen after I log in, console shows a JavaScript error but I don't know what it means. Thanks, Tom",Technical
+1156,Feedback on recent update,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Meera",General
+1206,How does your pricing compare to competitors,"Doing some research before we sign up, could you share how your plans compare price-wise to similar tools.",General
+1045,Billing cycle date is wrong,"My billing cycle used to renew on the 1st but it now shows Jul 11 instead. I didn't change any settings, so I'm confused about why the date moved. Thanks, Tom",Billing
+1096,API returning 403 for valid requests,"I've been trying to log in for the last hour and keep getting a 500 internal server error. My teammates say they can log in fine. Thanks, Fatima",Technical
+1046,Tax amount looks incorrect,"Please cancel auto-renewal on my account effective immediately, I do not want to be charged again next cycle. Thanks, Wei",Billing
+1152,Do you have a referral program,"We're organizing an industry meetup next quarter and wondered if your company would be interested in sponsoring or having a booth. Thanks, Emma",General
+1121,Employee ID card not issued yet,"I recently accepted a new role internally and need an updated offer letter reflecting the new title and compensation. Thanks, Fatima",HR
+1212,General question about data retention,"How long do you retain ticket and account data after someone closes their account, just curious for our own records.",General
+1073,Uploads stuck at 0% forever,"The page is stuck on a loading spinner and never finishes loading, I've tried clearing cache and a different browser with the same result. Thanks, Priya",Technical
+1086,Dashboard showing blank white screen,"When I try to export my data to CSV, the button spins for a bit and then nothing happens, no file downloads and no error shows up. Thanks, Meera",Technical
+1106,PF withdrawal process query,"I'm writing to formally submit my resignation, my last working day will be Mar 9. Please let me know the next steps for offboarding. Thanks, Wei",HR
+1047,Duplicate charge on my account,"My statement shows my subscription was charged twice this month, once on the 1st and once on Jul 16. Only one charge should have gone through. Thanks, Wei",Billing
+1091,Password reset link not working,"Every time I open the dashboard on my laptop it crashes within a few seconds of loading. I've tried reinstalling twice, same result. Running Windows 11. Thanks, Lucia",Technical
+1116,Background verification pending,"My payslip for Sep 4 shows a lower amount than expected, it looks like a deduction was applied that I don't recognize. Could someone review this? Thanks, Ravi",HR
+1186,Unsubscribe from marketing emails,"Wanted to share some quick feedback after using the latest update, overall it feels smoother but I have a couple of small suggestions. Thanks, Meera",General
+1074,Password reset link not working,"When I try to export my data to CSV, the button spins for a bit and then nothing happens, no file downloads and no error shows up. Thanks, Wei",Technical
+1049,Refund not received yet,"I keep getting an error when I try to update my payment method on the web portal, it just says 'transaction failed' with no other detail. Thanks, Wei",Billing
+1056,Export to CSV is failing silently,"I requested a password reset and clicked the link in the email but it just says the link has expired, even though I clicked it within a minute. Thanks, Nina",Technical
+1035,Late fee applied by mistake,"My statement shows my subscription was charged twice this month, once on the 1st and once on Jul 1. Only one charge should have gone through. Thanks, Emma",Billing
+1181,Event sponsorship inquiry,"Could you share more detail on what's included in the enterprise pricing tier compared to the standard one? Thanks, Wei",General
+1133,Requesting work from home approval,"I'm trying to enroll in the health benefits plan before the deadline but the portal keeps throwing an error when I submit my selections. Thanks, Daniel",HR

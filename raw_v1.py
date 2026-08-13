@@ -59,3 +59,13 @@ preds = model.predict(new_vec)
 
 for ticket, pred in zip(new_tickets, preds):
     print(f"{pred:12} | {ticket}")
+
+
+# limitations of this version:
+# - stopword list is short and hand-typed, missing a lot of common filler words
+# - only unigrams, no bigrams, so phrases like "not working" get split apart
+# - no confidence score returned, just the top label, so a wrong guess like
+#   the "student discounts" one above would get silently auto-assigned
+#   instead of flagged for review
+# - didn't compare against Logistic Regression, just went with Naive Bayes
+#   as a first pass

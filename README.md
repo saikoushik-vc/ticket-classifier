@@ -1,14 +1,50 @@
 # Support Ticket Auto-Categorization
 
 Reads a support ticket (subject + body) and predicts one of four categories:
-Billing, Technical, HR, General. Also returns a confidence score, flags
+Billing, Technical, HR, General. Returns a confidence score, flags
 low-confidence predictions for manual review instead of auto-assigning them,
-and tags urgent tickets with a separate keyword rule.
+and tags urgent tickets separately.
 
-No dataset was attached to the assignment, so `generate_dataset.py`
-synthesizes one (~220 tickets, roughly balanced across the 4 categories).
-It includes a batch of deliberately ambiguous tickets so the categories
-aren't trivially separable, see the comment at the top of that file.
+## How this was built
+
+No dataset came with the assignment, so the training data (`data/tickets.csv`)
+was synthesized with AI assistance and then reviewed by me for balance and
+realism before use, see `generate_dataset.py` for how it's assembled.
+
+From there I built this in two passes:
+
+**v1, `raw_v1.py`** - a rough first pass I wrote and ran myself, step by
+step: load data, basic cleaning, TF-IDF, Naive Bayes, predictions on 5 new
+tickets. Got 97.7% test accuracy and correctly predicted 4 of 5 new tickets
+(missed a "student discounts" ticket, predicted HR instead of General).
+The comment block at the bottom of that file lists what I knew was missing
+(short stopword list, no bigrams, no confidence score, only tried one model).
+
+**Enhanced version** - addresses those gaps: Logistic Regression compared
+against Naive Bayes rather than assumed, bigrams added to TF-IDF, a 60%
+confidence threshold that routes uncertain predictions to manual review
+instead of guessing, a keyword-based urgency tag, and a Streamlit demo so it
+works as an actual on-demand tool instead of a static script. This is the
+version described in the rest of this README and in `ticket_classifier.ipynb`.
+
+### Screenshots
+
+`raw_v1.py` output, the rough first pass, 97.7% test accuracy, 4 of 5 new
+tickets correct:
+
+![raw v1 terminal output](screenshots/raw_v1_output.png)
+
+Streamlit demo, high confidence, auto-assigned: a clear-cut billing
+complaint scores 61.9% and gets classified directly, no review needed.
+
+![streamlit high confidence](screenshots/streamlit_high_confidence.png)
+
+Streamlit demo, low confidence, flagged for review: a vague ticket with no
+real category signal scores 28.7% across the board, and instead of guessing,
+the system routes it to manual review. This is the threshold from section 6
+of the notebook working as intended.
+
+![streamlit low confidence](screenshots/streamlit_low_confidence.png)
 
 ## Files
 
@@ -16,6 +52,7 @@ aren't trivially separable, see the comment at the top of that file.
 |---|---|
 | `data/tickets.csv` | the labeled training data |
 | `generate_dataset.py` | builds `data/tickets.csv` |
+| `raw_v1.py` | the rough first pass, kept as-is to show the starting point |
 | `ticket_classifier.ipynb` | main notebook: cleaning, TF-IDF, model comparison, evaluation, confidence/review logic, priority tagging, predictions on new tickets, reflection |
 | `ticket_utils.py` | shared cleaning + classification logic used by `app.py` and `predict_cli.py` |
 | `train.py` | standalone training script, saves `model.pkl` / `vectorizer.pkl` |
@@ -63,7 +100,7 @@ doesn't need training data.
 
 ## Reflection
 
-With more data I'd want real (or at least less template generated) tickets,
+With more data I'd want real (or at least less template-generated) tickets,
 since the current synthetic set is fairly cleanly separable per category and
 the near-perfect test accuracy in the notebook is partly a reflection of
 that, not just the model. I'd also want historical outcomes on past

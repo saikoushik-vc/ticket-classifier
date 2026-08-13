@@ -19,3 +19,17 @@ df["text"] = (df["subject"] + " " + df["body"]).apply(clean_text)
 print(df[["subject", "text"]].head(3))
 
 print(df["text"].iloc[0])
+
+from sklearn.model_selection import train_test_split
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+X_train, X_test, y_train, y_test = train_test_split(
+    df["text"], df["category"], test_size=0.2, random_state=42
+)
+
+vectorizer = TfidfVectorizer(max_features=1000)
+X_train_vec = vectorizer.fit_transform(X_train)
+X_test_vec = vectorizer.transform(X_test)
+
+print(X_train_vec.shape)
+print(X_test_vec.shape)
